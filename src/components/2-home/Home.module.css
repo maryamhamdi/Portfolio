@@ -37,8 +37,7 @@ a:hover {
 }
 .home .left .image img {
   animation: popupImge 1s forwards;
-
-  width: 130px;
+  width: 355px;
   padding: 2px;
   border-radius: 50%;
   border: 1px solid var(--blue);

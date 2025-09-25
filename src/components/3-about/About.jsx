@@ -11,11 +11,11 @@ function About() {
       </div>
       <div className={style.data}>
         <div className={style.image}>
-          <img src="/img/Me.jpg" />
+          <img src="/img/WhatsApp Image 2025-09-23 at 12.11.20_fdb25f21.jpg" />
         </div>
         <div className={style.text}>
           <p>
-       I'm Mariam Hamdy! passionate Front-end Developer specialized in React.js. My journey into coding started with curiosity, and since then I’ve been driven by the excitement of transforming ideas into interactive digital experiences. Over time, I’ve built responsive websites and applications using technologies like HTML, CSS, JavaScript, Bootstrap, and React — always focusing on usability and clean design. Check out my portfolio to see some of my work for yourself!
+       I am a passionate front-end developer specializing in React.js and a current student at the Faculty of Computer Science and Information Systems, October 6 University (Senior 2026). My journey into coding started with curiosity, and since then I’ve been driven by the excitement of transforming ideas into interactive digital experiences. Over time, I’ve built responsive websites and applications using technologies like HTML, CSS, JavaScript, Bootstrap, and React — always focusing on usability and clean design. Check out my portfolio to see some of my work for yourself!
            <br>
          </br>
              <br></br>

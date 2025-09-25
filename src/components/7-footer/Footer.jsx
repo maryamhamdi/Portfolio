@@ -48,6 +48,9 @@ function Footer() {
           </div>
         </Col>
         <Col>
+        <h5 style={{ fontSize: "16px" }} >Thank You For Visiting My Portfolio.</h5>
+        </Col>
+        <Col>
           <p className={style.name}>
             Developed By <span>Mariam Hamdy</span>
           </p>

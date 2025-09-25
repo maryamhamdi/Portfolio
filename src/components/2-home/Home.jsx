@@ -13,7 +13,7 @@ function Home() {
     <div className={style.home}>
       <div className={style.left}>
         <div className={style.image}>
-          <img src="/img/Me.jpg" alt="imge" />
+          <img src="/img/WhatsApp Image 2025-09-23 at 12.11.20_fdb25f21.jpg" alt="imge" />
           {/* <span>
             <VerifiedIcon />
           </span> */}
